@@ -26,3 +26,19 @@ This tutorial is taken largely from [Let’s Make a Bar Chart](http://bost.ocks.
 
 # Incorporating Data
 
+## Creating the Skeleton
+
+1. Add in the following code to create some skeleton elements
+
+```js
+d3.select(".chart")
+	.selectAll("div")
+	.data(inputData, function(d) { return d["Jan 2015"];})
+	.enter().append("div");
+```
+* [`d3.select(".chart")`](https://github.com/mbostock/d3/wiki/Selections#d3_select) grabs our chart div from the html
+* [`.selectAll("div")`](https://github.com/mbostock/d3/wiki/Selections#d3_selectAll) grabs all of the div elements it can find
+* [`.data(inputData, function(d) { return d["Jan 2015"];})`](https://github.com/mbostock/d3/wiki/Selections#d3_selectAll) joins our data with div tags
+* `index.html` should render a blank page but there will be a div for each entry in the data
+
+## 
