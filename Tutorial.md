@@ -59,3 +59,20 @@ d3.select(".chart")
 	.enter().append("div")
 	.text(function(d){ return d.Name; });
 ```
+
+# Add some color
+
+1. Add the following to your index.css file
+
+```
+.chart div {
+	font: 10px sans-serif;
+	background-color: steelblue;
+	text-align: right;
+	padding: 3px;
+	margin: 1px;
+	color: white;
+}
+```
+
+* One significant benefit of d3 is that it's output is html and can be styled as you would an html element
