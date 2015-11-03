@@ -80,3 +80,5 @@ d3.select(".chart")
 It should now look something like the below.
 
 ![](https://github.com/ryanvgates/BCTRidershipWithD3/blob/gh-pages/images/OutputAfterAddingColor.png)
+
+# Sorting our data
