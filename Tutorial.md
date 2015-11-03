@@ -30,7 +30,7 @@ This tutorial is taken largely from [Let’s Make a Bar Chart](http://bost.ocks.
 
 1. Add in the following code to create some skeleton elements
 
-```js
+```javascript
 d3.select(".chart")
 	.selectAll("div")
 	.data(inputData, function(d) { return d["Jan 2015"];})
@@ -41,4 +41,12 @@ d3.select(".chart")
 * [`.data(inputData, function(d) { return d["Jan 2015"];})`](https://github.com/mbostock/d3/wiki/Selections#d3_selectAll) joins our data with div tags
 * `index.html` should render a blank page but there will be a div for each entry in the data
 
-## 
+## Adding the Title
+
+1. Add the below line to the index.js file 
+
+```javascript
+.text(function(d){ return d.Name; });
+```
+
+* The [.text()](https://github.com/mbostock/d3/wiki/Selections#text) function adds text to the div tags that are created for each entry in the list.
