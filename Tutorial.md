@@ -76,3 +76,7 @@ d3.select(".chart")
 ```
 
 * One significant benefit of d3 is that it's output is html and can be styled as you would an html element
+
+It should now look something like the below.
+
+![](https://github.com/ryanvgates/BCTRidershipWithD3/blob/gh-pages/images/OutputAfterAddingColor.png)
