@@ -39,6 +39,7 @@ d3.select(".chart")
 * [`d3.select(".chart")`](https://github.com/mbostock/d3/wiki/Selections#d3_select) grabs our chart div from the html
 * [`.selectAll("div")`](https://github.com/mbostock/d3/wiki/Selections#d3_selectAll) grabs all of the div elements it can find
 * [`.data(inputData, function(d) { return d["Jan 2015"];})`](https://github.com/mbostock/d3/wiki/Selections#d3_selectAll) joins our data with div tags
+    * [`.data()`](https://github.com/mbostock/d3/wiki/Selections#d3_selectAll) can accept a key function which allows us to handle complex objects
 * `index.html` should render a blank page but there will be a div for each entry in the data
 
 ## Adding the Title
@@ -50,3 +51,11 @@ d3.select(".chart")
 ```
 
 * The [.text()](https://github.com/mbostock/d3/wiki/Selections#text) function adds text to the div tags that are created for each entry in the list.
+* The end result will look like below
+
+```javascript
+d3.select(".chart")
+	.selectAll("div")
+	.enter().append("div")
+	.text(function(d){ return d.Name; });
+```
