@@ -116,7 +116,9 @@ It should now look something like the below.
 1. Add the below line of code to sort the data
 
 ```javascript
-inputData = inputData.sort(function(x,y) { return y["Jan 2015"] - x["Jan 2015"]; });
+inputData = inputData.sort(function(x,y) { 
+    return y["Jan 2015"] - x["Jan 2015"]; 
+});
 ```
 * Here we are using the javascript [`.sort()`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort) function to order our data.
 * The end result looks like below.
