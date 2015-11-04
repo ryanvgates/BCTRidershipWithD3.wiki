@@ -91,4 +91,10 @@ inputData = inputData.sort(function(x,y) { return y["Jan 2015"] - x["Jan 2015"];
 * Here we are using the javascript [`.sort()`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort) function to order our data.
 * The end result looks like below.
 
+# Add Data Values
 
+1. Add the below javascript function to show the data values on mouse over
+
+```javascript
+
+```
