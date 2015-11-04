@@ -87,9 +87,8 @@ d3.select(".chart")
 ```
 * [`d3.scale.linear()`](https://github.com/mbostock/d3/wiki/Quantitative-Scales#linear) this helps establish relative sizing amongst elements
 * [`d3.style()`](https://github.com/mbostock/d3/wiki/Selections#style) applies a uniform in-line style to all elements selected
-* Now our output is starting to be digestable
 
-
+![](https://github.com/ryanvgates/BCTRidershipWithD3/blob/gh-pages/images/AfterAddingTheWidth.png)
 
 ## Add some color
 
