@@ -157,4 +157,4 @@ d3.select(".chart")
 
 ![](https://github.com/ryanvgates/BCTRidershipWithD3/blob/gh-pages/images/FormattedTooltip.png)
 
-# The End for now!
+# The End!
