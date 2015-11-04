@@ -42,7 +42,7 @@ d3.select(".chart")
     * [`.data()`](https://github.com/mbostock/d3/wiki/Selections#d3_selectAll) can accept a key function which allows us to handle complex objects
 * `index.html` should render a blank page but there will be a div for each entry in the data
 
-![](https://github.com/ryanvgates/BCTRidershipWithD3/blob/gh-pages/images/EmptyDivs.png)
+![Screenshot of empty div tags](https://github.com/ryanvgates/BCTRidershipWithD3/blob/gh-pages/images/EmptyDivs.png)
 
 ## Adding some text
 
@@ -61,7 +61,7 @@ d3.select(".chart")
 	.enter().append("div")
 	.text(function(d){ return d.Name; });
 ```
-![](https://github.com/ryanvgates/BCTRidershipWithD3/blob/gh-pages/images/AfterAddingTheText.png)
+![Screenshot of a list of the routes](https://github.com/ryanvgates/BCTRidershipWithD3/blob/gh-pages/images/AfterAddingTheText.png)
 
 # Making it look nicer
 
@@ -88,7 +88,7 @@ d3.select(".chart")
 * [`d3.scale.linear()`](https://github.com/mbostock/d3/wiki/Quantitative-Scales#linear) this helps establish relative sizing amongst elements
 * [`d3.style()`](https://github.com/mbostock/d3/wiki/Selections#style) applies a uniform in-line style to all elements selected
 
-![](https://github.com/ryanvgates/BCTRidershipWithD3/blob/gh-pages/images/AfterAddingTheWidth.png)
+![Screenshot of Inspect showing width attributes](https://github.com/ryanvgates/BCTRidershipWithD3/blob/gh-pages/images/AfterAddingTheWidth.png)
 
 ## Add some color
 
@@ -109,7 +109,7 @@ d3.select(".chart")
 
 It should now look something like the below.
 
-![](https://github.com/ryanvgates/BCTRidershipWithD3/blob/gh-pages/images/OutputAfterAddingColor.png)
+![Screenshot after adding color](https://github.com/ryanvgates/BCTRidershipWithD3/blob/gh-pages/images/OutputAfterAddingColor.png)
 
 # Sorting our data
 
@@ -123,7 +123,7 @@ inputData = inputData.sort(function(x,y) {
 * Here we are using the javascript [`.sort()`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort) function to order our data.
 * The end result looks like below.
 
-![](https://github.com/ryanvgates/BCTRidershipWithD3/blob/gh-pages/images/SortedTransitData.png)
+![Screenshot after sorting the data](https://github.com/ryanvgates/BCTRidershipWithD3/blob/gh-pages/images/SortedTransitData.png)
 
 # Add Data Values
 
@@ -155,6 +155,6 @@ d3.select(".chart")
 ```
 * And the output will look like this screenshot
 
-![](https://github.com/ryanvgates/BCTRidershipWithD3/blob/gh-pages/images/FormattedTooltip.png)
+![Screenshot with a formatted tooltip](https://github.com/ryanvgates/BCTRidershipWithD3/blob/gh-pages/images/FormattedTooltip.png)
 
 # The End!
