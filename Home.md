@@ -42,7 +42,9 @@ d3.select(".chart")
     * [`.data()`](https://github.com/mbostock/d3/wiki/Selections#d3_selectAll) can accept a key function which allows us to handle complex objects
 * `index.html` should render a blank page but there will be a div for each entry in the data
 
-## Adding the Title
+![](https://github.com/ryanvgates/BCTRidershipWithD3/blob/gh-pages/images/EmptyDivs.png)
+
+## Adding some text
 
 1. Add the below line to the index.js file 
 
