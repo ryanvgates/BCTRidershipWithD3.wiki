@@ -134,6 +134,8 @@ inputData = inputData.sort(function(x,y) {
 ```
 * Here we're using the [`.attr()`](https://github.com/mbostock/d3/wiki/Selections#attr) function to set the title to create a tooltip effect
 
+![](https://github.com/ryanvgates/BCTRidershipWithD3/blob/gh-pages/images/AfterAddingTheTitle.png)
+
 ## Formatting the Data
 1. Add the below fragment to use the [`d3.format()`]() function to add comma separators
 ```javascript
