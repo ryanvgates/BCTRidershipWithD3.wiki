@@ -98,5 +98,29 @@ inputData = inputData.sort(function(x,y) { return y["Jan 2015"] - x["Jan 2015"];
 1. Add the below javascript function to show the data values on mouse over
 
 ```javascript
-
+.attr("title", function(d) { return d[jan2015] + " riders for January 2015."})
 ```
+* Here we're using the [`.attr()`](https://github.com/mbostock/d3/wiki/Selections#attr) function to set the title to create a tooltip effect
+
+## Formatting the Data
+1. Add the below fragment to use the [`d3.format()`]() function to add comma separators
+```javascript
+d3.format(",")(d["Jan 2015"])
+```
+* The final code will look like below.
+```javascript
+d3.select(".chart")
+	.selectAll("div")
+	.data(inputData, function(d) { return d["Jan 2015"];})
+	.enter().append("div")
+	.attr("title", function(d) { return d3.format(",")(d["Jan 2015"]) + " riders for January 2015."})
+	.style("width", function(d) { 
+		return x(d["Jan 2015"]) + "px"; 
+	})
+	.text(function(d){ return d.Name; });
+```
+* And the output will look like this screenshot
+
+![](https://github.com/ryanvgates/BCTRidershipWithD3/blob/gh-pages/images/FormattedTooltip.png)
+
+# The End for now!
