@@ -63,7 +63,35 @@ d3.select(".chart")
 ```
 ![](https://github.com/ryanvgates/BCTRidershipWithD3/blob/gh-pages/images/AfterAddingTheText.png)
 
-# Add some color
+# Making it look nicer
+
+## Setting the width
+
+1. Create the following variable and use it to set the width
+
+```javascript
+var x = d3.scale.linear()
+	.domain([0, d3.max(inputData, function(d) { 
+		return d["Jan 2015"];
+	})])
+	.range([0, 840]);
+
+d3.select(".chart")
+    .selectAll("div")
+    .data(inputData, function(d) { return d["Jan 2015"];})
+    .enter().append("div")
+    .style("width", function(d) { 
+      return x(d["Jan 2015"]) + "px"; 
+    })
+    .text(function(d){ return d.Name; });
+```
+* [`d3.scale.linear()`](https://github.com/mbostock/d3/wiki/Quantitative-Scales#linear) this helps establish relative sizing amongst elements
+* [`d3.style()`](https://github.com/mbostock/d3/wiki/Selections#style) applies a uniform in-line style to all elements selected
+* Now our output is starting to be digestable
+
+
+
+## Add some color
 
 1. Add the following to your index.css file
 
