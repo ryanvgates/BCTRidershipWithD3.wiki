@@ -61,6 +61,7 @@ d3.select(".chart")
 	.enter().append("div")
 	.text(function(d){ return d.Name; });
 ```
+![](https://github.com/ryanvgates/BCTRidershipWithD3/blob/gh-pages/images/AfterAddingTheText.png)
 
 # Add some color
 
