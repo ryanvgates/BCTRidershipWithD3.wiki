@@ -130,7 +130,7 @@ inputData = inputData.sort(function(x,y) {
 1. Add the below javascript function to show the data values on mouse over
 
 ```javascript
-.attr("title", function(d) { return d[jan2015] + " riders for January 2015."})
+.attr("title", function(d) { return d["Jan 2015"] + " riders for January 2015."})
 ```
 * Here we're using the [`.attr()`](https://github.com/mbostock/d3/wiki/Selections#attr) function to set the title to create a tooltip effect
 
